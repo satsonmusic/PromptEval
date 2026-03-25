@@ -1,0 +1,2 @@
+{"id":"sum-1","input":"Summarize: Apples are fruits.","requires":["Apples"],"forbids":["Bananas"],"min_words":5}
+{"id":"qa-1","input":"Q: What is 2+2?","requires":["4"],"forbids":[],"min_words":1}
